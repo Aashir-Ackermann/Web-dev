@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body {
+                font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            }
+            ul {
+                list-style: none;
+                padding: 0;
+            }
+            li {
+                display: inline-block;
+            }
+            section {
+                display: flex;
+            }
+            .feature-box div {
+                width: 100%;
+                margin: 5px; 
+                border-radius: 20px;
+            }
+            section.feature-box.sales div{
+                background: rgb(21, 21, 99);
+            }
+            section.feature-box.closeouts div {
+                background: rgb(71, 30, 71);
+            }
+        </style>
+        <title>My page</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="location.html">Location</a></li>
+                    <li><a href="contacts.html">Contact</a></li>
+                    <li><a href="test.html">Test</a></li>
+                </ul>
+            </nav>
+            <h1>Test</h1>
+        </header>
+        <section class="feature-box sales">
+            <div>a</div>
+            <div>b</div>
+            <div>c</div>
+        </section>
+        <section class="feature-box closeouts">
+            <div>d</div>
+            <div>e</div>
+        </section>
+    </body>
+</html>

@@ -1,0 +1,113 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    padding: 20px;
+    height: 350px;
+    background-color: rgb(131, 128, 117);
+    background-image: url(Images/tea.jpg);
+    background-size: 100%;
+    background-position: 0 -600px;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+
+/*HEADER*/
+
+header a {
+    color: rgb(247, 219, 175);
+    text-decoration: none;
+    margin-top: 40px;
+}
+
+header .mobile {
+    display: none;
+}
+
+header .logo a {
+    background-image: url(Images/logo.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    display: inline-block;
+    height: 80px;
+    position: relative;
+    text-indent: -999999px;
+    top: -20px;
+    width: 300px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0px;
+}
+
+nav li {
+    color: rgb(225, 200, 62); 
+    display:inline-block;
+    margin-right: 20px;
+    
+}
+nav li:last-child {
+    margin-right: 0;
+}
+
+/* RESPONSIVE RULES */
+ 
+@media screen and (max-width: 660px) {
+    header {
+        height: 200px;
+    }
+    header .mobile {
+        display: inline-block;
+    }
+    header .desktop {
+        display: none;
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    header {
+        height: 500px;
+    }
+}
+
+/*  FEATURES */
+
+.features {
+    background: hsl(46, 15%, 71%);
+    color: rgb(58, 44, 11);
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;  
+}
+.features figure {
+    margin: auto;
+    padding: 5px;
+    text-align: center;
+    width: 200px;
+}
+
+.features figure img {
+    border: 1px solid white;
+    border-radius: 50%;
+    box-shadow: rgb(98, 98, 98) 0 0 10px;
+    width: 200px;
+
+}
+
+/* RESPONSIVE RULES */
+ 
+
+/*FOOTER*/
+
+footer {
+    background: rgb(24, 24, 51);
+    color: #b0a67b;
+    font-size: 13px;
+    padding: 20px 20px;
+    text-align: center;
+}
